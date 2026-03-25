@@ -1,0 +1,7 @@
+word guessing game
+1)Built in terminal
+2)wordlist = (I,like,learning,new,things)
+first guess 1 word.save in file as string. guess second word .loop. save all in file. continue till end.
+tries = unlimited
+
+, "like" , "learning" , "new" , "things"
